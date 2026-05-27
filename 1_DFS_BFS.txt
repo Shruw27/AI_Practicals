@@ -1,0 +1,47 @@
+# Practical 1: DFS and BFS using Undirected Graph
+
+graph = {
+    'A': ['B', 'C'],
+    'B': ['A', 'D'],
+    'C': ['A', 'E'],
+    'D': ['B'],
+    'E': ['C']
+}
+
+# -------- DFS --------
+
+visited = []
+
+def DFS(node):
+    if node not in visited:
+        print(node, end=" ")
+        visited.append(node)
+
+        for i in graph[node]:
+            DFS(i)
+
+# -------- BFS --------
+
+def BFS(start):
+    visited = []
+    queue = []
+
+    visited.append(start)
+    queue.append(start)
+
+    while queue:
+        node = queue.pop(0)
+        print(node, end=" ")
+
+        for i in graph[node]:
+            if i not in visited:
+                visited.append(i)
+                queue.append(i)
+
+# -------- Main --------
+
+print("DFS:")
+DFS('A')
+
+print("\nBFS:")
+BFS('A')

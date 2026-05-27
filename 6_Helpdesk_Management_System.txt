@@ -1,0 +1,17 @@
+# Expert System: Help Desk Management
+
+print("=== Help Desk Expert System ===")
+
+problem = input("Enter your problem: ").lower()
+
+if "password" in problem:
+    print("Reset your password using Forgot Password.")
+
+elif "internet" in problem:
+    print("Restart the router.")
+
+elif "system" in problem:
+    print("Restart the computer.")
+
+else:
+    print("Ticket generated for support team.")

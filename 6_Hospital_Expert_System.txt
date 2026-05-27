@@ -1,0 +1,17 @@
+# Expert System: Hospital and Medical Facilities
+
+print("=== Hospital Expert System ===")
+
+symptom = input("Enter your symptom: ").lower()
+
+if symptom == "fever":
+    print("You may have viral infection.")
+
+elif symptom == "cold":
+    print("Take rest and drink warm water.")
+
+elif symptom == "headache":
+    print("You may need proper sleep.")
+
+else:
+    print("Consult a doctor.")
